@@ -1,0 +1,15 @@
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\bin\Debug\net10.0\BookWebApp.DataAccess.deps.json
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\bin\Debug\net10.0\BookWebApp.DataAccess.dll
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\bin\Debug\net10.0\BookWebApp.DataAccess.pdb
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\bin\Debug\net10.0\BookWebApp.Core.dll
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\bin\Debug\net10.0\BookWebApp.Core.pdb
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\BookWebApp.DataAccess.csproj.AssemblyReference.cache
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\BookWebApp.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\BookWebApp.DataAccess.AssemblyInfoInputs.cache
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\BookWebApp.DataAccess.AssemblyInfo.cs
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\BookWebApp.DataAccess.csproj.CoreCompileInputs.cache
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\BookWebA.41BF26F4.Up2Date
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\BookWebApp.DataAccess.dll
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\refint\BookWebApp.DataAccess.dll
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\BookWebApp.DataAccess.pdb
+D:\PetProjects\BookWebApp\BookWebApp.DataAccess\obj\Debug\net10.0\ref\BookWebApp.DataAccess.dll

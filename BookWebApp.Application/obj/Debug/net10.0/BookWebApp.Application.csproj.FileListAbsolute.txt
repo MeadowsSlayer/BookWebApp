@@ -1,0 +1,17 @@
+D:\PetProjects\BookWebApp\BookWebApp.Application\bin\Debug\net10.0\BookWebApp.Application.deps.json
+D:\PetProjects\BookWebApp\BookWebApp.Application\bin\Debug\net10.0\BookWebApp.Application.dll
+D:\PetProjects\BookWebApp\BookWebApp.Application\bin\Debug\net10.0\BookWebApp.Application.pdb
+D:\PetProjects\BookWebApp\BookWebApp.Application\bin\Debug\net10.0\BookWebApp.Core.dll
+D:\PetProjects\BookWebApp\BookWebApp.Application\bin\Debug\net10.0\BookWebApp.DataAccess.dll
+D:\PetProjects\BookWebApp\BookWebApp.Application\bin\Debug\net10.0\BookWebApp.Core.pdb
+D:\PetProjects\BookWebApp\BookWebApp.Application\bin\Debug\net10.0\BookWebApp.DataAccess.pdb
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\BookWebApp.Application.csproj.AssemblyReference.cache
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\BookWebApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\BookWebApp.Application.AssemblyInfoInputs.cache
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\BookWebApp.Application.AssemblyInfo.cs
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\BookWebApp.Application.csproj.CoreCompileInputs.cache
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\BookWebA.39A51717.Up2Date
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\BookWebApp.Application.dll
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\refint\BookWebApp.Application.dll
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\BookWebApp.Application.pdb
+D:\PetProjects\BookWebApp\BookWebApp.Application\obj\Debug\net10.0\ref\BookWebApp.Application.dll

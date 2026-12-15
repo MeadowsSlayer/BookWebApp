@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="BookWebApp.Application/BookWebApp.Application.csproj" />
+  <Project Path="bookwebapp.client/bookwebapp.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="BookWebApp.Core/BookWebApp.Core.csproj" />
+  <Project Path="BookWebApp.DataAccess/BookWebApp.DataAccess.csproj" />
+  <Project Path="BookWebApp.Server/BookWebApp.Server.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+version: '4.102.0'
+
+services:
+  postgres:
+    image: postgres:18
+    container_name: postgres
+    restart: always
+    ports:
+      - "5433:5433"
+    environment:
+      POSTGRES_DB: "bookreadapp"
+      POSTGRES_USER: "postgres"
+      POSTGRES_PASSWORD: "bookapp1234"
+
+volumes:
+  postgres-data:

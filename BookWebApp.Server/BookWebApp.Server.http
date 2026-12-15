@@ -1,0 +1,6 @@
+@BookWebApp.Server_HostAddress = http://localhost:5052
+
+GET {{BookWebApp.Server_HostAddress}}/books/
+Accept: application/json
+
+###
