@@ -6,7 +6,6 @@ import axios from 'axios'
 
 function Home() {
     const BASE_URL = 'https://localhost:63018/api/books';
-    const [searchQuery, setSearchQuery] = useState("");
     const [books, setBooks] = useState([]);
     const [loading, setLoading] = useState(true);
 
@@ -25,20 +24,8 @@ function Home() {
         loadAllBooks();
     }, [])
 
-    const handleSearch = () => { };
-
     return (
         <div className="home">
-            <form onSubmit={handleSearch} className="search-form">
-                <input
-                    type="text"
-                    placeholder="Search for books..."
-                    className="search-bar"
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                />
-                <button type="submit" className="search-button">Search</button>
-            </form>
             <div className="books-grid">
                 {books.map((book) => (<BookCard book={book} key={book.id} />))}
             </div>
@@ -46,7 +33,7 @@ function Home() {
                 <div className="loading">Loading...</div>
             ) : (
                 <div className="new-book-form">
-                    <Link to="/NewBook">
+                    <Link to="/new_book">
                         <button type="button" className="new-book-button">New Book</button>
                     </Link>
                 </div>

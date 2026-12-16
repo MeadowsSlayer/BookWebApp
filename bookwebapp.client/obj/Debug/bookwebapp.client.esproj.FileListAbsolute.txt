@@ -1,1 +1,2 @@
 D:\PetProjects\BookWebApp\bookwebapp.client\obj\Debug\bookwebapp.client.esproj.CoreCompileInputs.cache
+D:\PetProjects\BookWebApp\BookWebApp\bookwebapp.client\obj\Debug\bookwebapp.client.esproj.CoreCompileInputs.cache

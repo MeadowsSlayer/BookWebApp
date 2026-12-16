@@ -3,7 +3,7 @@
 "ServerUrl": "https://localhost:63018",
 "RedirectUrl": "",
 "LaunchCommand": "npm run dev",
-"WorkingDirectory": "D:\\PetProjects\\BookWebApp\\BookWebApp.Server\\..\\bookwebapp.client",
+"WorkingDirectory": "D:\\PetProjects\\BookWebApp\\BookWebApp\\BookWebApp.Server\\..\\bookwebapp.client",
 "MaxTimeoutInSeconds": "120",
 "KeepRunning": "false"
 }

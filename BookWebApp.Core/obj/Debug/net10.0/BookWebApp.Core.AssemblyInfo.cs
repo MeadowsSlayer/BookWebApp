@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BookWebApp.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f5754f6c0531607e8c735a1fdc051552c1b14f6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1a286ed913ed96778d0cb292336dc47f5017d80")]
 [assembly: System.Reflection.AssemblyProductAttribute("BookWebApp.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BookWebApp.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
