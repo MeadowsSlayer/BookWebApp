@@ -1,5 +1,4 @@
 .home {
-    padding: 2rem 0;
     width: 100%;
     box-sizing: border-box;
 }
@@ -17,4 +16,32 @@
     padding: 1rem;
     width: 100%;
     box-sizing: border-box;
+}
+
+.home-header {
+    position: relative;
+}
+
+.top-bg {
+    width: 120%;
+    opacity: 0.4;
+    margin: -31px 0px 0px -30px;
+}
+
+.top-title {
+    position: absolute;
+    text-align: center;
+    color: antiquewhite;
+    width: 100%;
+    top: 10%;
+    font-size: 124px;
+}
+
+.header-text {
+    position: absolute;
+    text-align: center;
+    color: antiquewhite;
+    width: 100%;
+    top: 45%;
+    font-size: 64px;
 }

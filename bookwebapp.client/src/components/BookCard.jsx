@@ -10,7 +10,7 @@ function BookCard({ book }) {
             <img src={image_path} alt={book.title} />
             <div className="book-overlay">
                 <button className="btn-more" onClick={onMoreClicked} >
-                    =
+                    View
                 </button>
             </div>
         </div>

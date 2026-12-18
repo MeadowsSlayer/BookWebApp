@@ -1,8 +1,8 @@
 .navbar {
     background-color: #000000;
-    padding: 1rem 2rem;
+    padding: 0rem 1rem;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     align-items: center;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
@@ -20,7 +20,6 @@
 
 .navbar-links {
     display: flex;
-    gap: 1rem;
     padding-left : 2rem;
     padding-right : 1rem;
 }
@@ -31,15 +30,17 @@
     gap: 2rem;
 }
 
-.nav-link {
+.navbar-link {
     font-size: 1rem;
-    padding: 0.5rem 1rem;
-    border-radius: 4px;
+    padding-top: 25px;
+    height: 70px;
+    width: 100px;
+    text-align: center;
     transition: background-color 0.2s;
 }
 
-    .nav-link:hover {
-        background-color: rgba(255, 255, 255, 0.1);
+    .navbar-link:hover {
+        background-color: #e12879;
     }
 
 .search-form {
@@ -70,8 +71,8 @@
 
 .search-button {
     padding: 0.75rem 1.5rem;
-    background-color: #e50914;
-    color: white;
+    background-color: #e12879;
+    color: antiquewhite;
     border-radius: 4px;
     font-weight: 500;
     transition: background-color 0.2s;
@@ -79,7 +80,7 @@
 }
 
     .search-button:hover {
-        background-color: #f40612;
+        background-color: #f43588;
     }
 
 @media (max-width: 1000px) {

@@ -26,6 +26,11 @@ function Home() {
 
     return (
         <div className="home">
+            <div className="home-header">
+                <img src="../images/site-bg/home-bg.jpg" className="top-bg"></img>
+                <h1 className="top-title">Book App</h1>
+                <p className="header-text">Book App is an site for all who love to read. Made to showcase web-development abilities of Jinn.</p>
+            </div>
             <div className="books-grid">
                 {books.map((book) => (<BookCard book={book} key={book.id} />))}
             </div>
